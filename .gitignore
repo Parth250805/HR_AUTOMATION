@@ -1,0 +1,29 @@
+# Generated output — rebuilt from HR_Dashboard_Data.xlsx by build_workbook.py
+HR_Automation_Dashboard.xlsx
+
+# Excel lock files (created while a workbook is open)
+~$*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
+
+# Local debugging artefacts
+HR_Automation_Dashboard_*.xlsx
+variant_*.xlsx
+v[0-9]*_*.xlsx

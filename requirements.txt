@@ -1,0 +1,20 @@
+# HR Automation Dashboard — Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Python 3.10 or newer.
+
+# Used by build_workbook.py to author the .xlsx (tables, formulas,
+# conditional formatting, data validation, defined names, comments).
+openpyxl>=3.1.5
+
+# Used by build_workbook.py for convenience reading. Optional — only
+# imported at the top of the script; openpyxl alone could do the job.
+pandas>=2.0.0
+
+# Used ONLY by scripts/recalc.py to drive Excel via COM and force a
+# full recalculation, then scan every cell for #REF! / #NAME? / etc.
+# Windows + Microsoft Excel only. Safe to skip on Mac/Linux — the
+# main build script (build_workbook.py) does not need it.
+pywin32>=306 ; platform_system == "Windows"
